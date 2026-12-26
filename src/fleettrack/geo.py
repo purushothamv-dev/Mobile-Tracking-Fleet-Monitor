@@ -1,7 +1,7 @@
 """Geographic helpers."""
 
 import numpy as np
-
+        
 EARTH_RADIUS_M = 6_371_000.0
 METERS_PER_DEGREE_LAT = 111_320.0
 
