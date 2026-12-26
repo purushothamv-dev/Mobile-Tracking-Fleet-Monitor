@@ -1,4 +1,4 @@
-"""Motion analytics, alerts and per-device summaries."""
+"""Motion analytics, alerts and per-device summaries."      ""
 
 import numpy as np
 import pandas as pd
