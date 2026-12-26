@@ -1,4 +1,4 @@
-"""Command-line interface: fleettrack {simulate,analyze}."""
+"""Command-line interface: fleettrack {simulate,analyze}."        ""
 
 import argparse
 import json
