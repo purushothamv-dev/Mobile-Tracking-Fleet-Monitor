@@ -1,4 +1,4 @@
-"""Simulated GPS pings for devices you own, used for demos and tests.
+"""Simulated GPS pings for devices you own, used for demos and tests      .
 
 Each simulated vehicle drives a random walk with occasional stops and speeding
 spikes, so the alert logic has something to find.
