@@ -1,4 +1,4 @@
-# mobile-tracking-fleet-monitor
+# Mobile-Tracking-Fleet-Monitor
 
 A GPS monitoring toolkit for vehicles or devices **you own**. It takes location pings, computes speed and distance, raises overspeed, idle and geofence alerts, summarizes each device, and draws a route map. A simulator generates demo data, so it runs without real hardware.
 
@@ -75,7 +75,3 @@ docker run --rm -v "$PWD/data:/app/data" fleet-monitor analyze --input /app/data
 - Replace the simulator with real GPS exports that use the same columns.
 - Add zones in `DEFAULT_GEOFENCES` or pass them through `Config`.
 - Add alert types in `analytics.py` and include them in `ALERT_COLUMNS`.
-
-## License
-
-MIT. Add a `LICENSE` file before publishing.
